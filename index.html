@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Coding Practice Questions for Interns</title>
+</head>
+<body>
+   <h1> JavaScript Coding Practice Questions for Interns</h1>
+   <script>
+// 1. Declare a variable using var, assign a number, redeclare it, and print both values.
+// var number=100
+// console.log(number) 
+// var number=200  
+// console.log(number) 
+
+
+
+
+
+
+// 2. Declare a variable using let and try redeclaring it. Observe the result.
+//  let .number=200
+//     console.log(number)
+//     let number=300
+//     console.log(number)
+
+// let me numbers reassign nhi hote hain but var me reassign ho jate hain. let block scope follow karta hai but var global scope follow karta hai. let me redeclare nhi kar sakte hain but var me kar sakte hain. let me error aayega but var me nhi aayega.
+
+
+// 3. Create a const variable and attempt to reassign it. Handle the error.
+
+//  const pi = 3.14;
+// try   {
+//    pi = 3.14159; // const variable ko re assign nhi kar sakte hain, isliye error aayega
+//  } catch (error) {
+//    console.error("Error: const variable ko reassign nhi kar sakte hain. " + error.message);
+//  }
+
+
+
+
+
+
+// 4. Write a program demonstrating block scope using let.
+
+    // {
+    // let name = "Ayush"; 
+    // console.log("inside", name); // output: Ayush
+    // }
+
+    // console.log("outside", name); // error:
+
+
+
+
+// 5. Write a program showing var does not follow block scope.
+//  Agar koi variable { } (curly braces) ke andar declare hota hai, to wo sirf us block ke andar hi accessible hota hai, bahar nahi.
+
+// {
+// var name = "Ayush"; 
+// console.log("", name); 
+// }
+
+// console.log("", name); 
+
+
+
+
+// 6. Create a const object, modify one property, and print before and after values.
+// {
+//   const person = {
+//     name: "Ayush",
+//     age: 21,
+//     city: "indore"
+//   };
+
+//   console.log("Before modification:", person);
+
+
+// person.age = 22; 
+// console.log("After modification:", person);
+
+// }
+
+
+
+
+// 7. Declare variables of all primitive data types and print their typeof.
+//JavaScript ke 7 primitive data types hote hain:
+
+// String
+
+// Number
+
+// BigInt
+
+// Boolean
+
+// Undefined
+
+// Null
+
+// Symbol
+
+
+
+
+// 8. Create an array of 5 numbers, print the first element, and add one new element.
+
+// let numbers = [1, 2, 3, 4, 5];
+// console.log("First element:", numbers[0]);
+// numbers.push(6);
+// console.log("Updated array:", numbers);
+
+
+
+// 9. Create an object with name, age, city and print all values using dot notation.
+// let person = {
+//   name: "Ayush",
+//   age: 21,
+//   city: "Indore"
+// };
+// console.log("Name:", person.name);
+// console.log("Age:", person.age);
+// console.log("City:", person.city);
+// Dot notation (object.property) ka use karke hum object ki values access karte hain.
+
+
+// 10. Write a program to check whether a variable is an array.
+// let numbers = [1, 2, 3, 4, 5];
+// if (Array.isArray(numbers)) {  
+//   console.log("numbers is an array.");
+// } else {
+//   console.log("numbers is not an array.");
+// }
+ // Array ek data structure hai jo multiple values ko ek single variable me store karta hai.
+
+// Matlab  ek box jisme multiple items rakh sakte ho.
+
+
+
+// 11. Copy a primitive variable into another variable, modify one, and print both.
+// let x = "Ayush";
+// let y = x;
+
+// y = "Ayush makode";
+
+// console.log("x:", x);
+// console.log("y:", y); 
+
+
+
+// 12. Copy an object into another variable, modify one property, and print both objects.
+// let person1 = {
+//   name: "Ayush",
+//   age: 21,
+//   city: "Indore"
+// };
+
+// let person2 = person1; 
+
+// person2.name = "Shibbu"; 
+
+// console.log("person1:", person1);
+// console.log("person2:", person2); 
+
+
+
+// 13. Perform all arithmetic operations (+, -, *, /, %) on two numbers.
+// let num1 = 10;
+// let num2 = 3;
+ 
+// console.log ("Addition:", num1 + num2); 
+// console.log ("Subtraction:", num1 - num2);
+// console.log ("Multiplication:", num1 * num2);
+// console.log ("Division:", num1 / num2);
+// console.log ("Modulus:", num1 % num2);
+
+
+
+
+// 15. Swap two numbers without using a third variable.
+//      
+// let a = 5;
+// let b = 10;
+// console.log("Before swapping");
+// console.log("a=", a);
+// console.log("b=", b);
+// a = a + b;
+// b = a - b;
+// a = b - a;
+// console.log("After swapping");
+// console.log("a=", a);   
+// console.log("b=", b);
+
+// 16. write a program to check whether a number is even or odd.
+// let number = 7;
+// if (number % 2 === 0) {
+//   console.log(number + " is an even number.");
+// } else {
+//   console.log(number + " is an odd number.");
+// }
+
+
+
+
+// 17. Compare two values using == and === and print the results.
+
+// let a = 5;
+// let b = 5;         
+// console.log("Using == :", a == b);   // true, because it compares values after type coercion
+// console.log("Using === :", a === b); // false, because it compares both value and type
+
+
+
+// 18. Use logical operators: If age > 18 AND hasID is true, print 'Allowed', otherwise 'Not Allowed'.
+
+
+// let age1 = 20;
+
+// let hasID = true;
+
+// if (age > 18 && hasID === true) {
+//     console.log("Allowed");
+// } else {
+//     console.log("Not Allowed");
+// }
+
+
+
+// 19. Write a program to find the largest of three numbers.
+// let a = 10;
+// let b = 25;
+// let c = 15;
+
+// if (a >= b && a >= c) {
+//   console.log("Largest number is:", a);
+// } else if (b >= a && b >= c) {
+//   console.log("Largest number is:", b);
+// } else {
+//   console.log("Largest number is:", c);
+// }
+
+
+
+
+
+
+// 20. Write a function declaration to calculate the square of a number.
+// function square(num) {
+//     return num * num;
+// }   
+// let number = 5555;
+// console.log("Square of", number, "is", square(number));
+
+
+
+// 21. Write a function expression to calculate the cube of a number.
+// let cube = function(num) {
+//     return num * num * num;
+// };
+// let number = 24256;
+// console.log("Cube of", number, "is", cube(number));
+
+
+
+
+// 22. Write an arrow function to add two numbers.
+
+// const add = (num1, num2) => {
+//     return num1 + num2;
+// };
+
+// console.log(add(4, 54556542));
+
+
+
+
+
+// 23. Create an arrow function to check if a number is positive, negative, or zero.
+// 24. Write a function that returns sum, difference, and product of two numbers.
+// 25. Create a function that takes an array and returns the sum of all elements.
+// 26. Create a calculator function that takes (num1, num2, operator) and performs +, -, *, /
+
+
+
+// calculator
+
+// function calculator(num1, num2, operator) {
+
+//     if (operator === "+") {
+//         return num1 + num2;
+//     } 
+//     else if (operator === "-") {
+//         return num1 - num2;
+//     } 
+//     else if (operator === "*") {
+//         return num1 * num2;
+//     } 
+//     else if (operator === "/") {
+//         if (num2 === 0) {
+//             return "Cannot divide by zero";
+//         }
+//         return num1 / num2;
+//     } 
+//     else {
+//         return "Invalid Operator";
+//     }
+// }
+
+// // Example usage
+// console.log(calculator(10, 5, "+"));
+// console.log(calculator(10, 5, "-"));
+// console.log(calculator(10, 5, "*"));
+// console.log(calculator(10, 5, "/"));
+
+</script>
+</body>
+</html>
